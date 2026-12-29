@@ -1,6 +1,9 @@
+%global el9 1
+%global fedora 0
+%global rhel 9
 Summary:  A collection of Python packages for OpenSIPS.
 Name:     python3-opensips
-Version:  0.1.9.20260522.6f194cf
+Version:  0.1.11
 Release:  1%{?dist}
 License:  GPL-3+
 Group:    System Environment/Daemons
